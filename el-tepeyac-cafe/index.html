@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Tepeyac Cafe | Boyle Heights, Los Angeles (Design Mockup)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#B3261E;--red-d:#8C1B15;--brown:#2B1810;--cream:#FFF4E0;--cream2:#FBE7C4;--gold:#F2A900;--green:#2F6B3F;--ink:#2B1810;--muted:#6B5646}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.1;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+/* language toggle */
+html[lang=es] .en{display:none!important}
+html[lang=en] .es{display:none!important}
+/* mockup banner */
+.mock{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+.mock b{color:var(--gold)}
+/* placeholder tag for unverified content */
+.ph{display:inline-block;border:1.5px dashed #b07a00;background:#fff7d6;color:#6a4a00;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;vertical-align:middle;letter-spacing:.02em}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--brown);color:var(--cream);border-bottom:4px solid var(--gold)}
+.nav{display:flex;align-items:center;gap:22px;padding-top:12px;padding-bottom:12px}
+.logo{font-family:'Fraunces',serif;font-weight:800;font-size:24px;text-decoration:none;color:var(--cream);margin-right:auto;line-height:1}
+.logo small{display:block;font-family:'DM Sans';font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+.nav a.l{text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+.nav a.l:hover{opacity:1;color:var(--gold)}
+.lang{display:flex;border:1.5px solid var(--gold);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--cream);font:700 13px 'DM Sans';padding:6px 12px;cursor:pointer}
+.lang button.on{background:var(--gold);color:var(--brown)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:999px;border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:16px;transition:.15s}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red-d)}
+.btn.gold{background:var(--gold);color:var(--brown)}.btn.gold:hover{filter:brightness(1.07)}
+.btn.line{border-color:var(--cream);color:var(--cream)}.btn.line:hover{background:var(--cream);color:var(--brown)}
+/* papel picado */
+.picado{height:34px;background:
+ conic-gradient(from 225deg at 50% 0,var(--red) 0 90deg,transparent 0) 0 0/46px 34px,
+ conic-gradient(from 225deg at 50% 0,var(--gold) 0 90deg,transparent 0) 23px 0/46px 34px;
+ background-color:var(--brown)}
+.picado2{height:30px;background:
+ conic-gradient(from 225deg at 50% 0,var(--green) 0 90deg,transparent 0) 0 0/46px 30px,
+ conic-gradient(from 225deg at 50% 0,var(--red) 0 90deg,transparent 0) 23px 0/46px 30px;background-color:var(--cream)}
+/* hero */
+.hero{background:radial-gradient(900px 500px at 85% 20%,#c9381f 0,transparent 60%),linear-gradient(135deg,#6e130e,#3a0f0a);color:var(--cream);padding:70px 0 80px;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;background:var(--gold);color:var(--brown);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,6vw,72px);margin-bottom:18px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p.lead{font-size:20px;max-width:540px;opacity:.95;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.plate{aspect-ratio:1;max-width:400px;margin-left:auto;border-radius:50%;background:
+ radial-gradient(circle at 50% 50%,#f6e1b5 0 34%,#e7c07a 35% 36%,#f6e1b5 37% 56%,#d9a95a 57% 58%,#fff4e0 59% 100%);
+ box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 10px rgba(255,255,255,.35);position:relative}
+.plate .burrito{position:absolute;left:14%;right:14%;top:36%;height:28%;border-radius:999px;background:linear-gradient(180deg,#e9c27e,#c98f3d 60%,#a8722a);box-shadow:0 12px 20px rgba(0,0,0,.3),inset 0 4px 0 rgba(255,255,255,.35);transform:rotate(-12deg)}
+.plate .sauce{position:absolute;left:26%;right:26%;top:40%;height:16%;border-radius:999px;background:repeating-linear-gradient(90deg,#b3261e 0 18px,#d84a2f 18px 30px);opacity:.92;transform:rotate(-12deg)}
+.plate .cap{position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);background:var(--cream);color:var(--brown);border:2px solid var(--brown);padding:6px 14px;border-radius:10px;font-size:12px;font-weight:700;white-space:nowrap}
+/* info strip */
+.strip{background:var(--cream2);border-bottom:2px solid #e6c88b}
+.strip .row{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.strip .cell{padding:20px 22px;border-right:1px dashed #c9a867}
+.strip .cell:last-child{border:0}
+.strip small{display:block;text-transform:uppercase;letter-spacing:.14em;font-size:11.5px;font-weight:700;color:var(--red)}
+.strip strong{font-size:18px}
+section{padding:78px 0}
+.sec-h{max-width:640px;margin-bottom:38px}
+.sec-h .k{color:var(--red);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:8px;display:block}
+.sec-h h2{font-size:clamp(32px,4.4vw,48px)}
+.sec-h p{color:var(--muted);margin-top:12px}
+/* dishes */
+.dishes{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.dish{background:#fff;border:2px solid var(--brown);border-radius:18px;overflow:hidden;box-shadow:6px 6px 0 var(--brown);display:flex;flex-direction:column}
+.dish .art{height:130px;position:relative}
+.d1 .art{background:linear-gradient(135deg,#b3261e,#e0662b)}
+.d2 .art{background:linear-gradient(135deg,#2f6b3f,#8fb55a)}
+.d3 .art{background:linear-gradient(135deg,#f2a900,#e0662b)}
+.d4 .art{background:linear-gradient(135deg,#6e130e,#b3261e)}
+.dish .art::after{content:"";position:absolute;left:18%;right:18%;top:36%;height:34%;border-radius:999px;background:rgba(255,244,224,.88);transform:rotate(-8deg);box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.dish .b{padding:18px 18px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.dish h3{font-size:22px}
+.dish p{font-size:15px;color:var(--muted);flex:1}
+.dish .tag{font-size:12px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.1em}
+.dish .price{font-weight:700}
+.more{margin-top:30px;background:var(--cream2);border:2px dashed #b07a00;border-radius:16px;padding:22px 24px}
+.more h3{font-size:22px;margin-bottom:10px}
+.more ul{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 24px;list-style:none}
+.more li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted #c9a867;padding:6px 0;font-size:15.5px}
+/* story */
+.story{background:var(--brown);color:var(--cream)}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.story h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:16px}
+.story p{opacity:.92;margin-bottom:14px}
+.since{aspect-ratio:4/3;border-radius:22px;background:linear-gradient(160deg,var(--gold),#d77a1a);display:grid;place-items:center;text-align:center;color:var(--brown);box-shadow:12px 12px 0 var(--red)}
+.since b{font-family:'Fraunces',serif;font-size:clamp(60px,10vw,120px);line-height:1;display:block}
+.since span{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:13px}
+/* rating */
+.rate{display:flex;flex-wrap:wrap;gap:26px;align-items:center;margin-bottom:28px}
+.big{font-family:'Fraunces',serif;font-size:72px;font-weight:800;line-height:1;color:var(--red)}
+.stars{color:var(--gold);font-size:26px;letter-spacing:3px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:#fff;border-radius:16px;padding:22px;border:2px solid #e6c88b}
+.rev q{display:block;font-size:17px;margin-bottom:12px;quotes:none}
+.rev .who{font-size:13px;color:var(--muted)}
+/* order */
+.order{background:linear-gradient(135deg,var(--green),#1f4d2c);color:#fff}
+.order .box{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.order h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:12px}
+.order .card{background:var(--cream);color:var(--ink);border-radius:20px;padding:26px;border:3px solid var(--brown);box-shadow:8px 8px 0 var(--brown)}
+.order .card h3{font-size:24px;margin-bottom:6px}
+.order .card .btn{width:100%;text-align:center;margin-top:12px}
+/* visit */
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.hours{width:100%;border-collapse:collapse;margin:10px 0 16px}
+.hours td{padding:9px 0;border-bottom:1px dotted #c9a867}
+.hours td:last-child{text-align:right;font-weight:700}
+.map{border-radius:20px;border:3px solid var(--brown);min-height:320px;background:
+ linear-gradient(90deg,transparent 48%,#fff 48% 52%,transparent 52%),linear-gradient(0deg,transparent 60%,#fff 60% 64%,transparent 64%),
+ repeating-linear-gradient(0deg,#ead9b4 0 38px,#e1cd9f 38px 40px),repeating-linear-gradient(90deg,transparent 0 58px,rgba(0,0,0,.05) 58px 60px);position:relative;display:grid;place-items:center;text-align:center;padding:20px}
+.map .pin{width:46px;height:46px;border-radius:50% 50% 50% 0;background:var(--red);transform:rotate(-45deg);margin:0 auto 10px;border:4px solid #fff;box-shadow:0 6px 12px rgba(0,0,0,.3)}
+.map p{background:var(--cream);border:2px solid var(--brown);border-radius:12px;padding:10px 14px;font-weight:700}
+footer{background:#1a0e09;color:#d9c7ae;padding:44px 0 30px;font-size:15px}
+footer .grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h4{color:var(--gold);margin-bottom:8px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+.legal{border-top:1px solid #3a2a20;margin-top:26px;padding-top:16px;font-size:13px;opacity:.8}
+@media(max-width:900px){
+ .hero .grid,.story .grid,.order .box,.visit .grid{grid-template-columns:1fr}
+ .plate{margin:10px auto 20px;max-width:300px}
+ .dishes{grid-template-columns:repeat(2,1fr)}
+ .revs{grid-template-columns:1fr}
+ .more ul{grid-template-columns:1fr 1fr}
+ .nav a.l{display:none}
+ footer .grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ body{font-size:16px}
+ .dishes,.more ul{grid-template-columns:1fr}
+ .strip .row{grid-template-columns:1fr}
+ .strip .cell{border-right:0;border-bottom:1px dashed #c9a867}
+ .nav{gap:10px;flex-wrap:wrap}
+ .nav .btn{padding:10px 16px;font-size:14px}
+ .hero{padding:48px 0 56px}
+ section{padding:54px 0}
+}
+</style>
+</head>
+<body>
+<div class="mock"><b>DESIGN MOCKUP</b> by AISS Labs &middot; not a live site &middot; dashed yellow tags mark sample or unverified content to confirm with the owner</div>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top">El Tepeyac Cafe<small>Boyle Heights &middot; Los Angeles</small></a>
+  <a class="l" href="#menu"><span class="en">Menu</span><span class="es">Men&uacute;</span></a>
+  <a class="l" href="#story"><span class="en">Our story</span><span class="es">Nuestra historia</span></a>
+  <a class="l" href="#visit"><span class="en">Visit</span><span class="es">Vis&iacute;tanos</span></a>
+  <div class="lang" role="group" aria-label="Language"><button id="b-en" class="on" onclick="setLang('en')">EN</button><button id="b-es" onclick="setLang('es')">ES</button></div>
+  <a class="btn gold" href="#order"><span class="en">Order online</span><span class="es">Pedir en l&iacute;nea</span></a>
+ </div>
+</header>
+<div class="picado" aria-hidden="true"></div>
+
+<main id="top">
+<section class="hero" style="padding-top:64px">
+ <div class="wrap grid">
+  <div>
+   <span class="eyebrow"><span class="en">Family-run &middot; Boyle Heights</span><span class="es">Negocio familiar &middot; Boyle Heights</span></span>
+   <h1><span class="en">Home of the <em>Hollenbeck Burrito</em> and the Manuel&nbsp;Special.</span><span class="es">Casa del <em>Burrito Hollenbeck</em> y el Manuel&nbsp;Special.</span></h1>
+   <p class="lead"><span class="en">Massive burritos and homestyle Mexican food, served in Boyle Heights since the 1950s. Come hungry. Bring the family.</span><span class="es">Burritos enormes y comida mexicana casera, servidos en Boyle Heights desde los a&ntilde;os 50. Ven con hambre. Trae a la familia.</span></p>
+   <div class="cta">
+    <a class="btn gold" href="#order"><span class="en">Order online</span><span class="es">Pedir en l&iacute;nea</span></a>
+    <a class="btn line" href="tel:+13232681960"><span class="en">Call (323) 268-1960</span><span class="es">Llama (323) 268-1960</span></a>
+   </div>
+  </div>
+  <div aria-hidden="true"><div class="plate"><div class="burrito"></div><div class="sauce"></div><span class="cap">Illustration &middot; replace with real photo</span></div></div>
+ </div>
+</section>
+
+<div class="strip"><div class="wrap row">
+ <div class="cell"><small><span class="en">Find us</span><span class="es">D&oacute;nde estamos</span></small><strong>812 N Evergreen Ave<br>Los Angeles, CA 90033</strong></div>
+ <div class="cell"><small><span class="en">Hours</span><span class="es">Horario</span></small><strong><span class="en">Mon&ndash;Fri 6 AM&ndash;7 PM<br>Sat&ndash;Sun 6 AM&ndash;8 PM</span><span class="es">Lun&ndash;Vie 6 AM&ndash;7 PM<br>S&aacute;b&ndash;Dom 6 AM&ndash;8 PM</span></strong> <span class="ph">confirm hours</span></div>
+ <div class="cell"><small><span class="en">Call to order</span><span class="es">Llama para ordenar</span></small><strong><a href="tel:+13232681960">(323) 268-1960</a></strong></div>
+</div></div>
+
+<section id="menu">
+ <div class="wrap">
+  <div class="sec-h"><span class="k"><span class="en">The famous ones</span><span class="es">Los famosos</span></span>
+   <h2><span class="en">What people drive across LA for</span><span class="es">Por lo que la gente cruza LA</span></h2>
+   <p><span class="en">Dish names below come from El Tepeyac&rsquo;s own public posts. Prices and full descriptions are placeholders until the owner confirms them.</span><span class="es">Los nombres de los platillos vienen de las publicaciones p&uacute;blicas de El Tepeyac. Los precios y descripciones son de ejemplo hasta que el due&ntilde;o los confirme.</span></p></div>
+  <div class="dishes">
+   <article class="dish d1"><div class="art"></div><div class="b"><span class="tag"><span class="en">House signature</span><span class="es">Especialidad de la casa</span></span><h3>Manuel Special</h3><p><span class="en">The burrito that made the cafe famous. <span class="ph">Add official description</span></span><span class="es">El burrito que hizo famoso al caf&eacute;. <span class="ph">Agregar descripci&oacute;n oficial</span></span></p><span class="price"><span class="ph">$ price</span></span></div></article>
+   <article class="dish d2"><div class="art"></div><div class="b"><span class="tag"><span class="en">Feeds 6&ndash;8</span><span class="es">Para 6&ndash;8 personas</span></span><h3>1-ft Manuel Special</h3><p><span class="en">The party-size version. Posted by the cafe as feeding 6&ndash;8 people. Great for game day and family gatherings.</span><span class="es">La versi&oacute;n para fiestas. El caf&eacute; la publica como suficiente para 6&ndash;8 personas. Ideal para el partido y reuniones familiares.</span></p><span class="price"><span class="ph">$ price</span></span></div></article>
+   <article class="dish d3"><div class="art"></div><div class="b"><span class="tag"><span class="en">Original</span><span class="es">El original</span></span><h3>Hollenbeck Burrito</h3><p><span class="en">The original home of the Hollenbeck burrito, per the cafe&rsquo;s Facebook page. <span class="ph">Add ingredients</span></span><span class="es">La casa original del burrito Hollenbeck, seg&uacute;n la p&aacute;gina de Facebook del caf&eacute;. <span class="ph">Agregar ingredientes</span></span></p><span class="price"><span class="ph">$ price</span></span></div></article>
+   <article class="dish d4"><div class="art"></div><div class="b"><span class="tag"><span class="en">Breakfast</span><span class="es">Desayuno</span></span><h3>Kiko&rsquo;s Special Ranchera</h3><p><span class="en">Two enchiladas with your choice of meat, cheese on top, and two eggs covered in ranchera sauce.</span><span class="es">Dos enchiladas con la carne de su elecci&oacute;n, queso encima y dos huevos ba&ntilde;ados en salsa ranchera.</span></p><span class="price"><span class="ph">$ price</span></span></div></article>
+  </div>
+  <div class="more">
+   <h3><span class="en">More from the menu</span><span class="es">M&aacute;s del men&uacute;</span> <span class="ph">sample layout &ndash; replace with real menu</span></h3>
+   <ul>
+    <li><span>Sample menu item</span><span>$0.00</span></li><li><span>Sample menu item</span><span>$0.00</span></li><li><span>Sample menu item</span><span>$0.00</span></li>
+    <li><span>Sample menu item</span><span>$0.00</span></li><li><span>Sample menu item</span><span>$0.00</span></li><li><span>Sample menu item</span><span>$0.00</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+<div class="picado2" aria-hidden="true"></div>
+
+<section class="story" id="story">
+ <div class="wrap grid">
+  <div>
+   <span class="eyebrow"><span class="en">Our story</span><span class="es">Nuestra historia</span></span>
+   <h2><span class="en">A Boyle Heights neighborhood landmark.</span><span class="es">Un punto de referencia de Boyle Heights.</span></h2>
+   <p><span class="en">El Tepeyac Cafe opened in the 1950s and is still a modest, family-run spot known for oversized burritos and homestyle Mexican food.</span><span class="es">El Tepeyac Cafe abri&oacute; en los a&ntilde;os 50 y sigue siendo un lugar humilde y familiar, conocido por sus burritos enormes y su comida mexicana casera.</span></p>
+   <p><span class="ph">Owner&rsquo;s own story, family names and photos go here</span></p>
+  </div>
+  <div class="since" aria-hidden="true"><div><span>Boyle Heights</span><b>1950s</b><span>Est. &middot; confirm year</span></div></div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <div class="sec-h"><span class="k"><span class="en">Neighbors say</span><span class="es">Los vecinos dicen</span></span><h2><span class="en">Thousands of reviews, one burrito legend.</span><span class="es">Miles de rese&ntilde;as, una leyenda de burritos.</span></h2></div>
+  <div class="rate"><div class="big">4.5</div><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div><div><span class="en">on Google &middot; about 4,956 reviews</span><span class="es">en Google &middot; unas 4,956 rese&ntilde;as</span> <span class="ph">figure from third-party listing &ndash; verify</span></div></div></div>
+  <div class="revs">
+   <div class="rev"><q>&ldquo;Sample review: replace with a real customer review.&rdquo;</q><div class="who">&mdash; Sample reviewer &middot; <span class="ph">sample, not a real review</span></div></div>
+   <div class="rev"><q>&ldquo;Sample review: replace with a real customer review.&rdquo;</q><div class="who">&mdash; Sample reviewer &middot; <span class="ph">sample, not a real review</span></div></div>
+   <div class="rev"><q>&ldquo;Sample review: replace with a real customer review.&rdquo;</q><div class="who">&mdash; Sample reviewer &middot; <span class="ph">sample, not a real review</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <div class="wrap box">
+  <div>
+   <h2><span class="en">Order for pickup. Skip the guesswork.</span><span class="es">Ordena para recoger. Sin complicaciones.</span></h2>
+   <p style="font-size:19px;opacity:.95"><span class="en">One official place to order, with the real menu and real hours. Big party? Ask about the 1-ft Manuel Special.</span><span class="es">Un solo lugar oficial para ordenar, con el men&uacute; y el horario reales. &iquest;Fiesta grande? Pregunta por el Manuel Special de 1 pie.</span></p>
+  </div>
+  <div class="card">
+   <h3><span class="en">Order online</span><span class="es">Pedir en l&iacute;nea</span></h3>
+   <p style="color:var(--muted);font-size:15px"><span class="en">Button links to the cafe&rsquo;s existing online ordering page once confirmed.</span><span class="es">El bot&oacute;n enlaza a la p&aacute;gina de pedidos en l&iacute;nea del caf&eacute; una vez confirmada.</span> <span class="ph">link ordering page</span></p>
+   <a class="btn red" href="#order" onclick="return false"><span class="en">Start my order</span><span class="es">Empezar mi pedido</span></a>
+   <a class="btn gold" href="tel:+13232681960"><span class="en">Or call (323) 268-1960</span><span class="es">O llama (323) 268-1960</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap grid">
+  <div>
+   <div class="sec-h" style="margin-bottom:14px"><span class="k"><span class="en">Visit</span><span class="es">Vis&iacute;tanos</span></span><h2><span class="en">Come hungry.</span><span class="es">Ven con hambre.</span></h2></div>
+   <p><strong>El Tepeyac Cafe</strong><br>812 N Evergreen Ave, Boyle Heights<br>Los Angeles, CA 90033<br><a href="tel:+13232681960"><strong>(323) 268-1960</strong></a></p>
+   <table class="hours"><tr><td><span class="en">Monday&ndash;Friday</span><span class="es">Lunes a viernes</span></td><td>6 AM &ndash; 7 PM</td></tr><tr><td><span class="en">Saturday&ndash;Sunday</span><span class="es">S&aacute;bado y domingo</span></td><td>6 AM &ndash; 8 PM</td></tr></table>
+   <span class="ph">confirm hours, parking and wait-time notes with owner</span>
+  </div>
+  <div class="map" role="img" aria-label="Map placeholder"><div><div class="pin"></div><p>812 N Evergreen Ave<br><small>Map placeholder &middot; embed live map</small></p></div></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap grid">
+  <div><h4>El Tepeyac Cafe</h4>812 N Evergreen Ave, Los Angeles, CA 90033<br>(323) 268-1960<br><br><span class="en">Original home of the Hollenbeck burrito and the Manuel Special.</span><span class="es">Casa original del burrito Hollenbeck y el Manuel Special.</span></div>
+  <div><h4><span class="en">Follow</span><span class="es">S&iacute;guenos</span></h4><a href="https://www.facebook.com/Eltepeyaccafe1BH">Facebook</a><br><a href="https://www.instagram.com/officialtepeyaccafe/">Instagram</a></div>
+  <div><h4><span class="en">Explore</span><span class="es">Explora</span></h4><a href="#menu">Menu</a><br><a href="#story">Story</a><br><a href="#visit">Visit</a></div>
+ </div>
+ <div class="wrap legal">Design mockup prepared by AISS Labs. Not affiliated with or approved by El Tepeyac Cafe. Sample content is marked.</div>
+</footer>
+
+<script>
+function setLang(l){document.documentElement.lang=l;document.getElementById('b-en').classList.toggle('on',l==='en');document.getElementById('b-es').classList.toggle('on',l==='es');}
+</script>
+</body>
+</html>

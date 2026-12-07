@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airport Chiropractic | Austin, TX (Design Mockup)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2A3C;--teal:#0F766E;--teal-l:#CCEFEA;--mint:#EEF8F6;--coral:#E8664A;--ink:#12303F;--muted:#547080;--line:#D6E4E8;--bg:#FBFDFD}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.12;color:var(--navy)}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+html[lang=es] .en{display:none!important}
+html[lang=en] .es{display:none!important}
+.mock{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+.mock b{color:#7be0d3}
+.ph{display:inline-block;border:1.5px dashed #b07a00;background:#fff7d6;color:#6a4a00;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;vertical-align:middle}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;padding-top:12px;padding-bottom:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font-weight:800;color:var(--navy);font-size:19px;line-height:1.1}
+.logo i{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--teal),#14a39a);display:grid;place-items:center}
+.logo i::before{content:"";width:6px;height:20px;background:#fff;border-radius:3px;box-shadow:0 0 0 0 #fff,0 4px 0 -1px rgba(255,255,255,.0);transform:rotate(0)}
+.logo small{display:block;font-weight:500;font-size:11.5px;color:var(--muted)}
+.nav a.l{text-decoration:none;font-weight:600;font-size:15px;color:var(--muted)}
+.nav a.l:hover{color:var(--teal)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:#fff;border:0;color:var(--muted);font:700 13px 'Plus Jakarta Sans';padding:6px 12px;cursor:pointer}
+.lang button.on{background:var(--navy);color:#fff}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:12px;border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:16px;transition:.15s}
+.btn.teal{background:var(--teal);color:#fff}.btn.teal:hover{background:#0b5f58}
+.btn.coral{background:var(--coral);color:#fff}.btn.coral:hover{filter:brightness(.95)}
+.btn.ghost{border-color:var(--teal);color:var(--teal);background:#fff}.btn.ghost:hover{background:var(--mint)}
+.hero{background:linear-gradient(180deg,var(--mint),#fff);padding:64px 0 56px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--teal-l),transparent 68%)}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:46px;align-items:center;position:relative}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:600;color:var(--teal);margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,60px);margin-bottom:18px}
+.hero h1 span.a{color:var(--teal)}
+.hero p.lead{font-size:19.5px;color:var(--muted);max-width:540px;margin-bottom:26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;font-size:14.5px;color:var(--muted)}
+.trust b{color:var(--navy)}
+.form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 24px 50px rgba(11,42,60,.12)}
+.form h3{font-size:25px;margin-bottom:4px}
+.form p.s{font-size:14.5px;color:var(--muted);margin-bottom:16px}
+.f{margin-bottom:12px}
+.f label{display:block;font-size:13px;font-weight:700;color:var(--navy);margin-bottom:4px}
+.f input,.f select,.f textarea{width:100%;padding:12px 13px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.f.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btn{width:100%;text-align:center}
+.form .fine{font-size:12.5px;color:var(--muted);margin-top:10px}
+section{padding:76px 0}
+.sec-h{max-width:660px;margin-bottom:36px}
+.sec-h .k{color:var(--teal);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;display:block;margin-bottom:8px}
+.sec-h h2{font-size:clamp(30px,4vw,44px)}
+.sec-h p{color:var(--muted);margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.card .ic{width:52px;height:52px;border-radius:14px;background:var(--teal-l);margin-bottom:16px;position:relative}
+.card .ic::after{content:"";position:absolute;inset:14px;border-radius:50%;border:4px solid var(--teal)}
+.card:nth-child(2) .ic::after{border-radius:6px;transform:rotate(45deg);inset:15px}
+.card:nth-child(3) .ic::after{border-radius:4px 20px 4px 20px}
+.card h3{font-size:23px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:16px}
+.note{margin-top:22px;background:#fff;border:1.5px dashed #b07a00;border-radius:14px;padding:14px 18px;font-size:15px}
+.team{background:var(--navy);color:#fff}
+.team .sec-h h2{color:#fff}.team .sec-h p{color:#b9d0d8}.team .sec-h .k{color:#7be0d3}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.doc{background:#12384d;border-radius:20px;padding:24px;border:1px solid #1f4b63}
+.avatar{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#14a39a,#0F766E);margin-bottom:14px;position:relative;overflow:hidden}
+.avatar::before{content:"";position:absolute;left:28px;top:16px;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.85)}
+.avatar::after{content:"";position:absolute;left:14px;top:50px;width:56px;height:50px;border-radius:50%;background:rgba(255,255,255,.85)}
+.doc h3{color:#fff;font-size:21px;margin-bottom:4px}
+.doc p{color:#b9d0d8;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;margin-bottom:12px}
+.step h3{font-size:19px;margin-bottom:6px}.step p{font-size:15px;color:var(--muted)}
+.rate{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-bottom:26px}
+.big{font-family:'Source Serif 4',serif;font-size:68px;font-weight:700;line-height:1;color:var(--teal)}
+.stars{color:#F5B301;font-size:25px;letter-spacing:3px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.rev q{display:block;margin-bottom:12px;quotes:none}
+.rev .who{font-size:13px;color:var(--muted)}
+.visit{background:var(--mint)}
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.hours{width:100%;border-collapse:collapse;margin:10px 0 14px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:700}
+.map{border-radius:20px;border:1px solid var(--line);min-height:300px;background:
+ linear-gradient(90deg,transparent 48%,#fff 48% 52%,transparent 52%),linear-gradient(0deg,transparent 56%,#fff 56% 60%,transparent 60%),
+ repeating-linear-gradient(0deg,#dcebe8 0 38px,#d1e3df 38px 40px);display:grid;place-items:center;text-align:center;padding:20px}
+.map .pin{width:44px;height:44px;border-radius:50% 50% 50% 0;background:var(--coral);transform:rotate(-45deg);margin:0 auto 10px;border:4px solid #fff;box-shadow:0 6px 12px rgba(0,0,0,.2)}
+.map p{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:700;font-size:15px}
+footer{background:#071c28;color:#a9c0c9;padding:42px 0 28px;font-size:15px}
+footer .grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin-bottom:8px;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+footer a{text-decoration:none}footer a:hover{color:#7be0d3}
+.legal{border-top:1px solid #16394c;margin-top:24px;padding-top:16px;font-size:13px}
+@media(max-width:900px){
+ .hero .grid,.visit .grid{grid-template-columns:1fr}
+ .cards,.docs,.revs{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .nav a.l{display:none}
+ footer .grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ body{font-size:16px}
+ .steps{grid-template-columns:1fr}
+ .nav{gap:10px;flex-wrap:wrap}.nav .btn{padding:10px 16px;font-size:14px}
+ .hero{padding:40px 0 40px}section{padding:52px 0}
+ .f.two{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="mock"><b>DESIGN MOCKUP</b> by AISS Labs &middot; not a live site &middot; dashed yellow tags mark sample or unverified content to confirm with the clinic</div>
+
+<header><div class="wrap nav">
+ <a class="logo" href="#top"><i aria-hidden="true"></i><span>Airport Chiropractic<small>Austin, Texas</small></span></a>
+ <a class="l" href="#care"><span class="en">Care</span><span class="es">Cuidado</span></a>
+ <a class="l" href="#team"><span class="en">Doctors</span><span class="es">Doctores</span></a>
+ <a class="l" href="#visit"><span class="en">Visit</span><span class="es">Visita</span></a>
+ <div class="lang" role="group" aria-label="Language"><button id="b-en" class="on" onclick="setLang('en')">EN</button><button id="b-es" onclick="setLang('es')">ES</button></div>
+ <a class="btn teal" href="#book"><span class="en">Request appointment</span><span class="es">Solicitar cita</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap grid">
+  <div>
+   <span class="pill"><span class="en">Se habla espa&ntilde;ol &middot; Austin, TX</span><span class="es">Se habla espa&ntilde;ol &middot; Austin, TX</span></span>
+   <h1><span class="en">Recover from injury and pain with <span class="a">care you can trust</span>.</span><span class="es">Recup&eacute;rate de lesiones y dolor con <span class="a">atenci&oacute;n de confianza</span>.</span></h1>
+   <p class="lead"><span class="en">Airport Chiropractic treats acute injuries, neurological conditions and musculoskeletal disorders, working with orthopedic surgeons, pain management physicians and neurosurgeons.</span><span class="es">Airport Chiropractic trata lesiones agudas, condiciones neurol&oacute;gicas y trastornos musculoesquel&eacute;ticos, en colaboraci&oacute;n con cirujanos ortop&eacute;dicos, m&eacute;dicos del dolor y neurocirujanos.</span></p>
+   <div class="cta">
+    <a class="btn coral" href="#book"><span class="en">Request an appointment</span><span class="es">Solicitar una cita</span></a>
+    <a class="btn ghost" href="tel:+15129260990"><span class="en">Call (512) 926-0990</span><span class="es">Llama (512) 926-0990</span></a>
+   </div>
+   <div class="trust">
+    <span><b>4.9 &#9733;</b> <span class="en">from 141 reviews (Birdeye)</span><span class="es">de 141 rese&ntilde;as (Birdeye)</span></span>
+    <span><b><span class="en">Mon&ndash;Fri</span><span class="es">Lun&ndash;Vie</span></b> 9 AM&ndash;6 PM</span>
+    <span class="ph">Celebrating 26 years? confirm</span>
+   </div>
+  </div>
+  <form class="form" id="book" onsubmit="return false">
+   <h3><span class="en">Request an appointment</span><span class="es">Solicitar una cita</span></h3>
+   <p class="s"><span class="en">Mockup form. The clinic will confirm your time by phone. Not for emergencies.</span><span class="es">Formulario de ejemplo. La cl&iacute;nica confirmar&aacute; su hora por tel&eacute;fono. No es para emergencias.</span></p>
+   <div class="f two"><div><label><span class="en">Name</span><span class="es">Nombre</span></label><input placeholder="Jane Doe"></div><div><label><span class="en">Phone</span><span class="es">Tel&eacute;fono</span></label><input placeholder="(512) 555-0100"></div></div>
+   <div class="f"><label><span class="en">What brings you in?</span><span class="es">&iquest;Qu&eacute; lo trae?</span></label><select><option>Injury (accident, work, sports)</option><option>Neck, back or joint pain</option><option>Nerve or neurological symptoms</option><option>Other</option></select></div>
+   <div class="f two"><div><label><span class="en">Preferred day</span><span class="es">D&iacute;a preferido</span></label><select><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option></select></div><div><label><span class="en">Preferred time</span><span class="es">Hora preferida</span></label><select><option>Morning</option><option>Afternoon</option></select></div></div>
+   <button class="btn teal" type="button"><span class="en">Send request</span><span class="es">Enviar solicitud</span></button>
+   <p class="fine"><span class="en">Live version would connect to the clinic&rsquo;s scheduling tool.</span><span class="es">La versi&oacute;n real se conectar&iacute;a con el sistema de citas de la cl&iacute;nica.</span> <span class="ph">choose booking tool</span></p>
+  </form>
+ </div>
+</section>
+
+<section id="care">
+ <div class="wrap">
+  <div class="sec-h"><span class="k"><span class="en">How we help</span><span class="es">C&oacute;mo ayudamos</span></span><h2><span class="en">Care for three kinds of problems</span><span class="es">Atenci&oacute;n para tres tipos de problemas</span></h2><p><span class="en">Categories are taken from the clinic&rsquo;s current &ldquo;Our Practice&rdquo; page. Condition lists and treatments below are sample text until the doctors approve them.</span><span class="es">Las categor&iacute;as provienen de la p&aacute;gina actual &ldquo;Our Practice&rdquo; de la cl&iacute;nica. Las listas de condiciones y tratamientos son de ejemplo hasta que los doctores las aprueben.</span></p></div>
+  <div class="cards">
+   <article class="card"><div class="ic"></div><h3><span class="en">Acute injuries</span><span class="es">Lesiones agudas</span></h3><p><span class="en">Recent injuries that need prompt, careful evaluation and a clear recovery plan.</span><span class="es">Lesiones recientes que necesitan evaluaci&oacute;n pronta y cuidadosa y un plan claro de recuperaci&oacute;n.</span> <span class="ph">sample copy</span></p></article>
+   <article class="card"><div class="ic"></div><h3><span class="en">Neurological conditions</span><span class="es">Condiciones neurol&oacute;gicas</span></h3><p><span class="en">Nerve-related symptoms evaluated with a team approach and referrals when needed.</span><span class="es">S&iacute;ntomas relacionados con los nervios, evaluados en equipo y con referidos cuando sea necesario.</span> <span class="ph">sample copy</span></p></article>
+   <article class="card"><div class="ic"></div><h3><span class="en">Musculoskeletal disorders</span><span class="es">Trastornos musculoesquel&eacute;ticos</span></h3><p><span class="en">Ongoing joint, muscle and spine problems addressed with hands-on care and rehab.</span><span class="es">Problemas continuos de articulaciones, m&uacute;sculos y columna, tratados con terapia manual y rehabilitaci&oacute;n.</span> <span class="ph">sample copy</span></p></article>
+  </div>
+  <div class="note"><strong><span class="en">Works with your other providers.</span><span class="es">Trabaja con sus otros proveedores.</span></strong> <span class="en">The clinic collaborates with orthopedic surgeons, pain management physicians and neurosurgeons (from the clinic&rsquo;s own website).</span><span class="es">La cl&iacute;nica colabora con cirujanos ortop&eacute;dicos, m&eacute;dicos del dolor y neurocirujanos (seg&uacute;n el sitio web de la cl&iacute;nica).</span></div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="sec-h"><span class="k"><span class="en">Your first visit</span><span class="es">Su primera visita</span></span><h2><span class="en">What to expect</span><span class="es">Qu&eacute; esperar</span></h2><p><span class="ph">sample process &ndash; clinic to confirm</span></p></div>
+  <div class="steps">
+   <div class="step"><h3><span class="en">Request a time</span><span class="es">Solicite una hora</span></h3><p><span class="en">Use the form or call the office.</span><span class="es">Use el formulario o llame a la oficina.</span></p></div>
+   <div class="step"><h3><span class="en">Evaluation</span><span class="es">Evaluaci&oacute;n</span></h3><p><span class="en">The doctor reviews your history and symptoms.</span><span class="es">El doctor revisa su historial y s&iacute;ntomas.</span></p></div>
+   <div class="step"><h3><span class="en">Your plan</span><span class="es">Su plan</span></h3><p><span class="en">You get a clear explanation of next steps.</span><span class="es">Recibe una explicaci&oacute;n clara de los pr&oacute;ximos pasos.</span></p></div>
+   <div class="step"><h3><span class="en">Ongoing care</span><span class="es">Cuidado continuo</span></h3><p><span class="en">Treatment and coordination with other providers.</span><span class="es">Tratamiento y coordinaci&oacute;n con otros proveedores.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="team" id="team">
+ <div class="wrap">
+  <div class="sec-h"><span class="k"><span class="en">Meet the doctors</span><span class="es">Conozca a los doctores</span></span><h2><span class="en">The people behind your care</span><span class="es">Las personas detr&aacute;s de su atenci&oacute;n</span></h2><p><span class="ph">Doctor names, credentials and photos not yet verified</span></p></div>
+  <div class="docs">
+   <div class="doc"><div class="avatar"></div><h3>Dr. [Name]</h3><p>Chiropractor &middot; <span class="ph">credentials</span></p></div>
+   <div class="doc"><div class="avatar"></div><h3>Dr. [Name]</h3><p>Chiropractor &middot; <span class="ph">credentials</span></p></div>
+   <div class="doc"><div class="avatar"></div><h3>Dr. [Name]</h3><p>Chiropractor &middot; <span class="ph">credentials</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <div class="sec-h"><span class="k"><span class="en">Patients say</span><span class="es">Los pacientes dicen</span></span><h2><span class="en">Trusted by Austin patients</span><span class="es">Con la confianza de pacientes de Austin</span></h2></div>
+  <div class="rate"><div class="big">4.9</div><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div><span class="en">141 reviews on Birdeye</span><span class="es">141 rese&ntilde;as en Birdeye</span></div></div></div>
+  <div class="revs">
+   <div class="rev"><q>&ldquo;Simply awsome the staff and coustomer service was amazing definitely reccomend this place to everyone&rdquo;</q><div class="who">&mdash; Hector Rodriguez, via Facebook, shown on Birdeye (about 9 years ago). Quoted exactly as posted.</div></div>
+   <div class="rev"><q>&ldquo;Sample review: replace with a recent real patient review.&rdquo;</q><div class="who">&mdash; Sample <span class="ph">not a real review</span></div></div>
+   <div class="rev"><q>&ldquo;Sample review: replace with a recent real patient review.&rdquo;</q><div class="who">&mdash; Sample <span class="ph">not a real review</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap grid">
+  <div>
+   <div class="sec-h" style="margin-bottom:12px"><span class="k"><span class="en">Visit us</span><span class="es">Vis&iacute;tenos</span></span><h2><span class="en">Airport Boulevard, Austin</span><span class="es">Airport Boulevard, Austin</span></h2></div>
+   <p><strong>Airport Chiropractic</strong><br>1144 Airport Blvd, Suite 210<br>Austin, TX 78702<br><a href="tel:+15129260990"><strong>(512) 926-0990</strong></a></p>
+   <table class="hours"><tr><td><span class="en">Monday&ndash;Friday</span><span class="es">Lunes a viernes</span></td><td>9 AM &ndash; 6 PM</td></tr><tr><td><span class="en">Saturday&ndash;Sunday</span><span class="es">S&aacute;bado y domingo</span></td><td><span class="en">Closed</span><span class="es">Cerrado</span></td></tr></table>
+   <span class="ph">confirm hours, insurance accepted, parking</span>
+  </div>
+  <div class="map" role="img" aria-label="Map placeholder"><div><div class="pin"></div><p>1144 Airport Blvd, Ste 210<br><small>Map placeholder &middot; embed live map</small></p></div></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap grid">
+  <div><h4>Airport Chiropractic</h4>1144 Airport Blvd, Suite 210, Austin, TX 78702<br>(512) 926-0990<br><br><span class="en">Se habla espa&ntilde;ol.</span><span class="es">Se habla espa&ntilde;ol.</span></div>
+  <div><h4><span class="en">Care</span><span class="es">Cuidado</span></h4><a href="#care">Acute injuries</a><br><a href="#care">Neurological</a><br><a href="#care">Musculoskeletal</a></div>
+  <div><h4><span class="en">Clinic</span><span class="es">Cl&iacute;nica</span></h4><a href="#team">Doctors</a><br><a href="#visit">Visit</a><br><a href="#book">Request appointment</a></div>
+ </div>
+ <div class="wrap legal">&copy; 2026 Design mockup prepared by AISS Labs. Not affiliated with or approved by Airport Chiropractic. This site does not provide medical advice. Sample content is marked.</div>
+</footer>
+<script>
+function setLang(l){document.documentElement.lang=l;document.getElementById('b-en').classList.toggle('on',l==='en');document.getElementById('b-es').classList.toggle('on',l==='es');}
+</script>
+</body>
+</html>

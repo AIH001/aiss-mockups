@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>West Hollywood Landscaping &amp; Hardscaping (Design Mockup)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1F3D2B;--forest2:#2C5440;--sage:#A7B99A;--sand:#F4EFE6;--sand2:#EAE2D2;--terra:#C2693D;--ink:#20281F;--muted:#5E6A5C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.05;color:var(--forest);font-weight:700}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.mock{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 14px}.mock b{color:#cfe3bf}
+.ph{display:inline-block;border:1.5px dashed #b07a00;background:#fff7d6;color:#6a4a00;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;vertical-align:middle}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e5e2d8}
+.nav{display:flex;align-items:center;gap:24px;padding-top:12px;padding-bottom:12px}
+.logo{margin-right:auto;text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:25px;color:var(--forest);line-height:1}
+.logo small{display:block;font-family:'Inter';font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin-top:3px}
+.nav a.l{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted)}.nav a.l:hover{color:var(--forest)}
+.tel{font-weight:700;text-decoration:none;color:var(--forest)}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:16px;transition:.15s}
+.btn.terra{background:var(--terra);color:#fff}.btn.terra:hover{background:#a8552d}
+.btn.forest{background:var(--forest);color:#fff}.btn.forest:hover{background:var(--forest2)}
+.btn.line{border-color:#fff;color:#fff}.btn.line:hover{background:#fff;color:var(--forest)}
+.hero{position:relative;color:#fff;min-height:620px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(180deg,#1b3a2a 0%,#2c5440 55%,#3d6b4f 100%)}
+.hero .sun{position:absolute;right:12%;top:70px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,#ffd9a0,#f3a96b 60%,rgba(243,169,107,0) 72%);opacity:.9}
+.hero .hill{position:absolute;left:-10%;right:-10%;border-radius:50% 50% 0 0}
+.hill.h1{bottom:-90px;height:260px;background:#274b38}
+.hill.h2{bottom:-130px;height:260px;left:20%;background:#1f3d2b}
+.hill.h3{bottom:-150px;height:240px;left:-30%;right:40%;background:#356148}
+.hero .in{position:relative;padding-top:70px;padding-bottom:150px;width:100%}
+.eyebrow{display:inline-block;letter-spacing:.2em;text-transform:uppercase;font-size:12.5px;font-weight:600;color:#cfe3bf;margin-bottom:16px}
+.hero h1{color:#fff;font-size:clamp(48px,7.5vw,92px);max-width:780px;margin-bottom:20px}
+.hero p.lead{font-size:19.5px;max-width:560px;opacity:.95;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{background:var(--forest);color:#fff}
+.proof .row{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.proof .c{padding:22px 10px;border-right:1px solid rgba(255,255,255,.14)}.proof .c:last-child{border:0}
+.proof b{display:block;font-family:'Cormorant Garamond',serif;font-size:36px;color:#ffd9a0;line-height:1.1}
+.proof span{font-size:13.5px;opacity:.9}
+section{padding:84px 0}
+.sec-h{max-width:660px;margin-bottom:38px}
+.sec-h .k{color:var(--terra);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;display:block;margin-bottom:8px}
+.sec-h h2{font-size:clamp(38px,5vw,58px)}
+.sec-h p{color:var(--muted);margin-top:12px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.s{background:var(--sand);border-radius:22px;padding:28px;border:1px solid var(--sand2);transition:.2s}
+.s:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(31,61,43,.12)}
+.s .ic{width:56px;height:56px;border-radius:16px;margin-bottom:18px;position:relative;background:var(--forest)}
+.s .ic::after{content:"";position:absolute;inset:15px;background:var(--sage)}
+.s:nth-child(1) .ic::after{border-radius:2px;background:repeating-linear-gradient(90deg,var(--sage) 0 3px,transparent 3px 7px)}
+.s:nth-child(2) .ic::after{border-radius:50%;background:var(--sage);inset:16px;box-shadow:0 0 0 4px var(--forest),0 0 0 6px var(--sage)}
+.s:nth-child(3) .ic::after{border-radius:2px 2px 0 0;clip-path:polygon(0 100%,0 40%,50% 0,100% 40%,100% 100%)}
+.s:nth-child(4) .ic::after{border-radius:3px;background:repeating-linear-gradient(0deg,var(--sage) 0 5px,transparent 5px 8px)}
+.s:nth-child(5) .ic::after{border-radius:50% 0 50% 0;background:var(--sage)}
+.s:nth-child(6) .ic::after{border-radius:4px;clip-path:polygon(0 0,100% 0,100% 60%,60% 100%,0 100%)}
+.s h3{font-size:28px;margin-bottom:8px}.s p{font-size:15.5px;color:var(--muted)}
+.gal{background:var(--sand)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+.t{border-radius:20px;position:relative;overflow:hidden;color:#fff;display:flex;align-items:flex-end}
+.t:nth-child(1){grid-column:span 2;grid-row:span 2;background:linear-gradient(160deg,#3e7a52,#9fcf74)}
+.t:nth-child(2){background:linear-gradient(160deg,#8b6a4f,#d9b98a)}
+.t:nth-child(3){background:linear-gradient(160deg,#2c5440,#7aa17a)}
+.t:nth-child(4){background:linear-gradient(160deg,#c2693d,#efb67f)}
+.t:nth-child(5){background:linear-gradient(160deg,#4d5f58,#a7b99a)}
+.t:nth-child(6){grid-column:span 4;background:linear-gradient(160deg,#355c47,#b6cc92)}
+.t::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 14px,transparent 14px 28px)}
+.t span{position:relative;margin:14px;background:rgba(0,0,0,.45);padding:7px 12px;border-radius:10px;font-size:13px;font-weight:600}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:p}
+.pr{border-top:3px solid var(--terra);padding-top:18px}
+.pr::before{counter-increment:p;content:"0" counter(p);font-family:'Cormorant Garamond',serif;font-size:44px;color:var(--terra);font-weight:700}
+.pr h3{font-size:26px;margin:4px 0 6px}.pr p{color:var(--muted);font-size:15.5px}
+.rev-sec{background:var(--forest);color:#fff}
+.rev-sec .sec-h h2{color:#fff}.rev-sec .sec-h p{color:#cfe3bf}.rev-sec .sec-h .k{color:#ffd9a0}
+.rate{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-bottom:26px}
+.big{font-family:'Cormorant Garamond',serif;font-size:76px;font-weight:700;line-height:1;color:#ffd9a0}
+.stars{color:#ffd9a0;font-size:24px;letter-spacing:3px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:#fff;color:var(--ink);border-radius:20px;padding:26px}
+.rev q{display:block;font-size:17px;margin-bottom:14px;quotes:none}
+.rev .who{font-size:13px;color:var(--muted)}
+.quote .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:start}
+.quote h2{font-size:clamp(38px,5vw,58px);margin-bottom:14px}
+.quote ul{list-style:none;margin-top:18px;color:var(--muted)}
+.quote li{padding:8px 0;border-bottom:1px solid #eee}
+.form{background:var(--sand);border:1px solid var(--sand2);border-radius:24px;padding:30px}
+.form h3{font-size:30px;margin-bottom:14px}
+.f{margin-bottom:12px}
+.f label{display:block;font-size:13px;font-weight:600;margin-bottom:4px;color:var(--forest)}
+.f input,.f select,.f textarea{width:100%;padding:12px 13px;border:1.5px solid #d6cfbe;border-radius:12px;font:inherit;font-size:16px;background:#fff}
+.f.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btn{width:100%;text-align:center}
+.form .fine{font-size:12.5px;color:var(--muted);margin-top:10px}
+.contact{background:var(--sand)}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.map{border-radius:22px;min-height:280px;border:1px solid var(--sand2);background:
+ linear-gradient(90deg,transparent 48%,#fff 48% 52%,transparent 52%),linear-gradient(0deg,transparent 60%,#fff 60% 64%,transparent 64%),repeating-linear-gradient(0deg,#e3ddc9 0 38px,#d9d2bb 38px 40px);display:grid;place-items:center;text-align:center;padding:20px}
+.map .pin{width:44px;height:44px;border-radius:50% 50% 50% 0;background:var(--terra);transform:rotate(-45deg);margin:0 auto 10px;border:4px solid #fff;box-shadow:0 6px 12px rgba(0,0,0,.2)}
+.map p{background:#fff;border-radius:12px;padding:10px 14px;font-weight:600;font-size:15px}
+footer{background:#142a1d;color:#b6c8b6;padding:42px 0 28px;font-size:15px}
+footer .grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+footer a{text-decoration:none}footer a:hover{color:#ffd9a0}
+.legal{border-top:1px solid #254533;margin-top:24px;padding-top:16px;font-size:13px}
+@media(max-width:900px){
+ .svc,.revs,.proc{grid-template-columns:1fr 1fr}
+ .tiles{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+ .t:nth-child(1){grid-column:span 2;grid-row:span 1}.t:nth-child(6){grid-column:span 2}
+ .quote .grid,.contact .grid{grid-template-columns:1fr}
+ .nav a.l,.tel{display:none}
+ .proof .row{grid-template-columns:1fr 1fr}.proof .c:nth-child(2){border-right:0}
+ footer .grid{grid-template-columns:1fr}
+ .revs{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ body{font-size:16px}
+ .svc,.proc{grid-template-columns:1fr}
+ .hero{min-height:560px}.hero .in{padding-top:44px;padding-bottom:130px}.hero .sun{width:110px;height:110px;right:6%;top:30px}
+ section{padding:56px 0}
+ .f.two{grid-template-columns:1fr}
+ .nav .btn{padding:10px 16px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="mock"><b>DESIGN MOCKUP</b> by AISS Labs &middot; not a live site &middot; dashed yellow tags mark sample or unverified content; project photos are gradient placeholders</div>
+
+<header><div class="wrap nav">
+ <a class="logo" href="#top">West Hollywood Landscaping &amp; Hardscaping<small>Design &middot; Build &middot; Los Angeles</small></a>
+ <a class="l" href="#services">Services</a><a class="l" href="#work">Our work</a><a class="l" href="#reviews">Reviews</a>
+ <a class="tel" href="tel:+18186464197">(818) 646-4197</a>
+ <a class="btn terra" href="#quote">Free quote</a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <div class="sun" aria-hidden="true"></div>
+ <div class="hill h3" aria-hidden="true"></div><div class="hill h1" aria-hidden="true"></div><div class="hill h2" aria-hidden="true"></div>
+ <div class="wrap in">
+  <span class="eyebrow">West Hollywood &middot; Landscape &amp; Hardscape</span>
+  <h1>Outdoor spaces built to be lived in.</h1>
+  <p class="lead">From bare-dirt yards to putting greens, patio covers and drought-smart planting. One team handles the design, the build and the follow-up.</p>
+  <div class="cta"><a class="btn terra" href="#quote">Get a free quote</a><a class="btn line" href="tel:+18186464197">Call (818) 646-4197</a></div>
+ </div>
+</section>
+
+<div class="proof"><div class="wrap row">
+ <div class="c"><b>4.8&#9733;</b><span>124 reviews on Birdeye</span></div>
+ <div class="c"><b>Turf &amp; greens</b><span>artificial turf, putting greens</span></div>
+ <div class="c"><b>Patios</b><span>covers, gazebos, hardscape</span></div>
+ <div class="c"><b>Planting</b><span>natives, succulents, proteas</span></div>
+</div></div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="sec-h"><span class="k">What we build</span><h2>Landscape design, installed start to finish</h2><p>Service types come from what customers describe in their public reviews. Descriptions below are sample copy until the owners approve them.</p></div>
+  <div class="svc">
+   <article class="s"><div class="ic"></div><h3>Artificial turf</h3><p>Low-maintenance lawns for front and back yards. <span class="ph">sample copy</span></p></article>
+   <article class="s"><div class="ic"></div><h3>Putting greens</h3><p>Custom backyard greens with different breaks, not just a flat patch. <span class="ph">sample copy</span></p></article>
+   <article class="s"><div class="ic"></div><h3>Patio covers &amp; gazebos</h3><p>Solid overhead sections combined with open trellis designs. <span class="ph">sample copy</span></p></article>
+   <article class="s"><div class="ic"></div><h3>Hardscape &amp; patios</h3><p>Pavers, patios and outdoor living areas. <span class="ph">sample copy &middot; confirm materials</span></p></article>
+   <article class="s"><div class="ic"></div><h3>Planting design</h3><p>Native plants, succulents and proteas suited to the California climate. <span class="ph">sample copy</span></p></article>
+   <article class="s"><div class="ic"></div><h3>Full yard transformations</h3><p>Redesigning a bare, weedy yard into a finished outdoor space. <span class="ph">sample copy</span></p></article>
+  </div>
+ </div>
+</section>
+
+<section class="gal" id="work">
+ <div class="wrap">
+  <div class="sec-h"><span class="k">Our work</span><h2>A portfolio that does the selling</h2><p>Each tile becomes a real project photo, with owner permission, plus a short caption: what it was, what we built. <span class="ph">gradient placeholders &ndash; no photos used</span></p></div>
+  <div class="tiles">
+   <div class="t"><span>Backyard transformation</span></div><div class="t"><span>Putting green</span></div><div class="t"><span>Patio cover</span></div>
+   <div class="t"><span>Planting</span></div><div class="t"><span>Artificial turf</span></div><div class="t"><span>Hardscape &amp; gazebo</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sec-h"><span class="k">How it works</span><h2>A clear path from first call to finished yard</h2><p><span class="ph">sample process &ndash; confirm with owners</span></p></div>
+  <div class="proc">
+   <div class="pr"><h3>Consultation</h3><p>Tell us about your yard and goals. Request a quote online or by phone.</p></div>
+   <div class="pr"><h3>Design &amp; estimate</h3><p>A detailed written estimate and a design plan you can review.</p></div>
+   <div class="pr"><h3>Build</h3><p>Our crew installs the work and keeps you updated along the way.</p></div>
+   <div class="pr"><h3>Follow-up</h3><p>We check in and handle any repairs promptly.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="rev-sec" id="reviews">
+ <div class="wrap">
+  <div class="sec-h"><span class="k">Customer reviews</span><h2>What homeowners say</h2><p>Excerpts quoted exactly from Google reviews as displayed on Birdeye.</p></div>
+  <div class="rate"><div class="big">4.8</div><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div>124 reviews &middot; <a href="https://reviews.birdeye.com/west-hollywood-landscaping-hardscaping-169860221421377" style="color:#ffd9a0">source: Birdeye</a></div></div></div>
+  <div class="revs">
+   <div class="rev"><q>&ldquo;joseph was really professional, super helpful, and we felt we could trust him.&rdquo;</q><div class="who">&mdash; Gabrielle H., Google review via Birdeye</div></div>
+   <div class="rev"><q>&ldquo;From the initial consultation to the final installation, the team was extremely professional and took the time to answer all of our questions about the process and materials.&rdquo;</q><div class="who">&mdash; Jaclyn Holloway, via Birdeye</div></div>
+   <div class="rev"><q>&ldquo;Joseph kept me updated at every step, making sure I understood each part of the landscaping process and felt comfortable with the plans and progress.&rdquo;</q><div class="who">&mdash; Louis Rice, via Birdeye</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="quote" id="quote">
+ <div class="wrap grid">
+  <div>
+   <span class="k" style="color:var(--terra);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:12.5px">Free quote</span>
+   <h2>Tell us about your yard.</h2>
+   <p style="color:var(--muted)">Share a few details and a photo if you have one. The team follows up with next steps.</p>
+   <ul><li>Detailed written estimates <span class="ph">confirm</span></li><li>Design planning for larger projects <span class="ph">confirm</span></li><li>Prefer to talk? <a href="tel:+18186464197"><strong>(818) 646-4197</strong></a></li></ul>
+  </div>
+  <form class="form" onsubmit="return false">
+   <h3>Request a free quote</h3>
+   <div class="f two"><div><label>Name</label><input placeholder="Jane Doe"></div><div><label>Phone</label><input placeholder="(310) 555-0100"></div></div>
+   <div class="f"><label>Email</label><input placeholder="jane@example.com"></div>
+   <div class="f"><label>Project type</label><select><option>Artificial turf</option><option>Putting green</option><option>Patio cover / gazebo</option><option>Hardscape / patio</option><option>Planting design</option><option>Full yard redesign</option></select></div>
+   <div class="f"><label>Tell us about your yard</label><textarea rows="3" placeholder="Size, goals, timeline"></textarea></div>
+   <button class="btn forest" type="button">Send my quote request</button>
+   <p class="fine">Mockup form. The live version would email the owners and confirm by phone. <span class="ph">choose form tool</span></p>
+  </form>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap grid">
+  <div>
+   <div class="sec-h" style="margin-bottom:12px"><span class="k">Visit</span><h2>West Hollywood</h2></div>
+   <p><strong>West Hollywood Landscaping &amp; Hardscaping</strong><br>750 N San Vicente Blvd<br>West Hollywood, CA 90069<br><a href="tel:+18186464197"><strong>(818) 646-4197</strong></a></p>
+   <p style="margin-top:12px"><span class="ph">Hours and service area: confirm with owners</span></p>
+  </div>
+  <div class="map" role="img" aria-label="Map placeholder"><div><div class="pin"></div><p>750 N San Vicente Blvd<br><small>Map placeholder &middot; embed live map</small></p></div></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap grid">
+  <div><h4>West Hollywood Landscaping &amp; Hardscaping</h4>750 N San Vicente Blvd, West Hollywood, CA 90069<br>(818) 646-4197<br><span class="ph">CSLB license # &ndash; add if applicable</span></div>
+  <div><h4>Services</h4><a href="#services">Turf &amp; greens</a><br><a href="#services">Patios &amp; covers</a><br><a href="#services">Planting</a></div>
+  <div><h4>Company</h4><a href="#work">Our work</a><br><a href="#reviews">Reviews</a><br><a href="#quote">Free quote</a></div>
+ </div>
+ <div class="wrap legal">&copy; 2026 Design mockup prepared by AISS Labs. Not affiliated with or approved by West Hollywood Landscaping &amp; Hardscaping. Sample content is marked.</div>
+</footer>
+</body>
+</html>
