@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dwyer&rsquo;s Caf&eacute; (Design Mockup)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7efe2;--ink:#2a211b;--accent:#b3261e;--accent2:#f2c14e;--dark:#3a1f14;--muted:#5f5a55}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.05;color:var(--dark)}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.mock{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 14px}.mock b{color:#ffd36b}
+.ph{display:inline-block;border:1.5px dashed #b07a00;background:#fff7d6;color:#6a4a00;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;vertical-align:middle;font-family:'Inter',sans-serif;letter-spacing:0;text-transform:none}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid #e8e3da}
+.nav{display:flex;align-items:center;gap:22px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{margin-right:auto;text-decoration:none;font-family:'Playfair Display',Georgia,serif;font-size:26px;color:var(--dark);line-height:1}
+.logo small{display:block;font-family:'Inter';font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-top:4px}
+.nav a.l{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted)}.nav a.l:hover{color:var(--dark)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:16px;transition:.15s}
+.btn.a{background:var(--accent);color:#fff}.btn.a:hover{filter:brightness(.9)}
+.btn.line{border-color:#fff;color:#fff}.btn.line:hover{background:#fff;color:var(--dark)}
+.btn.d{background:var(--dark);color:#fff}
+.hero{position:relative;color:#fff;background:var(--dark);overflow:hidden}
+.hero .in{position:relative;padding:90px 22px 110px;z-index:2}
+.hero .deco{position:absolute;inset:0;z-index:1;opacity:.9}
+.eyebrow{display:inline-block;letter-spacing:.2em;text-transform:uppercase;font-size:12.5px;font-weight:700;color:var(--accent2);margin-bottom:16px}
+.hero h1{color:#fff;font-size:clamp(44px,7vw,86px);max-width:820px;margin-bottom:20px}
+.hero p.lead{font-size:19px;max-width:600px;opacity:.95;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{background:var(--accent);color:#fff}
+.proof .row{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.proof .c{padding:22px 10px;border-right:1px solid rgba(255,255,255,.2)}.proof .c:last-child{border:0}
+.proof b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:32px;line-height:1.15}
+.proof span{font-size:13px;opacity:.95}
+section{padding:80px 0}
+.sec-h{max-width:680px;margin-bottom:36px}
+.k{display:block;letter-spacing:.2em;text-transform:uppercase;font-size:12.5px;font-weight:700;color:var(--accent);margin-bottom:10px}
+.sec-h h2{font-size:clamp(34px,4.6vw,52px);margin-bottom:12px}
+.sec-h p{color:var(--muted)}
+.menu{background:var(--bg)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:18px;padding:26px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35);border:1px solid #eee6d8}
+.card h3{font-size:25px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15.5px}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.story p{margin-bottom:14px}
+.photo{aspect-ratio:4/3;border-radius:20px;background:repeating-linear-gradient(45deg,var(--bg),var(--bg) 14px,#fff 14px,#fff 28px);display:grid;place-items:center;border:2px dashed #d8cbb2;text-align:center;padding:20px}
+.extra{background:var(--dark);color:#fff}.extra h2{color:#fff}.extra .sec-h p{color:rgba(255,255,255,.8)}
+.extra .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#fff}.extra .card h3{color:#fff}.extra .card p{color:rgba(255,255,255,.85)}
+form .f{margin-bottom:14px}form label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+form input,form textarea,form select{width:100%;padding:12px 14px;border:1.5px solid #d9d2c5;border-radius:12px;font:inherit;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fine{font-size:13px;color:var(--muted);margin-top:10px}
+.contact .grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
+.map{aspect-ratio:16/10;border-radius:20px;background:linear-gradient(135deg,#eef1ea,#dde4d6);display:grid;place-items:center;text-align:center;border:1px solid #d6dccd}
+.pin{width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--accent);margin:0 auto 10px}
+footer{background:#121212;color:#cfcac2;padding:54px 0 28px;font-size:15px}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin-bottom:10px;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+footer a{text-decoration:none}
+.legal{margin-top:34px;padding-top:18px;border-top:1px solid #2a2a2a;font-size:12.5px;color:#8d877e}
+.callbar{display:none}
+@media(max-width:860px){.nav a.l{display:none}.proof .row{grid-template-columns:repeat(2,1fr)}.proof .c:nth-child(2){border-right:0}.grid3,.story .grid,.contact .grid,footer .grid,.two{grid-template-columns:1fr}.hero .in{padding:64px 22px 80px}section{padding:60px 0}
+.callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;gap:8px;padding:10px;background:#fff;border-top:1px solid #ddd}.callbar a{flex:1;text-align:center;padding:13px 6px;font-size:15px}body{padding-bottom:70px}}
+</style>
+</head>
+<body id="top">
+<div class="mock"><b>DESIGN MOCKUP</b> by AISS Labs &middot; not a live site &middot; dashed yellow tags mark sample or unverified content to confirm with the owner</div>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top">Dwyer&rsquo;s Caf&eacute;<small>Downtown Lafayette &middot; Louisiana</small></a>
+  <a class="l" href="#menu">Menu</a>
+  <a class="l" href="#story">Our story</a>
+  <a class="l" href="#visit">Visit</a>
+  <a class="btn a" href="tel:+13372359364">Call (337) 235-9364</a>
+ </div>
+</header>
+<main>
+<section class="hero" style="padding:0">
+ <div class="deco" aria-hidden="true"><svg width="100%" height="100%" preserveAspectRatio="none" viewBox="0 0 1200 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a1f14"/><stop offset="1" stop-color="#6b2a18"/></linearGradient></defs><rect width="1200" height="600" fill="url(#g)"/><g opacity=".18" stroke="#f2c14e" stroke-width="3" fill="none"><path d="M820 40 L1160 40 L1160 560 L820 560 Z"/><path d="M820 210 L1160 210 M820 390 L1160 390 M990 40 L990 560"/><circle cx="990" cy="300" r="120"/></g></svg></div>
+ <div class="wrap in">
+  <span class="eyebrow">Downtown Lafayette since 1965 &middot; roots back to 1927</span>
+  <h1>Plate lunches, breakfast &amp; Cajun classics on Jefferson Street</h1>
+  <p class="lead">Home-style diner breakfasts and a daily plate-lunch line, served under one of Lafayette&rsquo;s most iconic stained-glass signs.</p>
+  <div class="cta"><a class="btn a" href="#menu">See the menu</a><a class="btn line" href="tel:+13372359364">Call for takeout</a></div>
+ </div>
+</section>
+<div class="proof"><div class="wrap row"><div class="c"><b>4.6&#9733;</b><span>~1,100+ Google reviews <span class="ph">confirm</span></span></div><div class="c"><b>1927</b><span>Pop Stinson&rsquo;s Caf&eacute; opens</span></div><div class="c"><b>1965</b><span>Becomes Dwyer&rsquo;s</span></div><div class="c"><b>Family-run</b><span>by the Dwyer family</span></div></div></div>
+
+<section class="menu" id="menu">
+ <div class="wrap">
+  <div class="sec-h"><span class="k">Menu</span><h2>Today&rsquo;s plate lunch &amp; all-day favorites</h2><p>A homepage that shows the daily specials first, so regulars and visitors see what&rsquo;s on the line before they walk in. <span class="ph">sample menu, confirm items</span></p></div>
+  <div class="grid3"><div class="card"><h3>Daily plate lunch</h3><p>Pick a main and sides from the hot line, like meatball stew and other rotating Louisiana specials.</p><p style="margin-top:10px"><span class="ph">prices &amp; full list: confirm with owner</span></p></div><div class="card"><h3>Southern breakfast</h3><p>Eggs, biscuits and gravy, hash browns and griddle favorites served from early morning.</p><p style="margin-top:10px"><span class="ph">prices &amp; full list: confirm with owner</span></p></div><div class="card"><h3>Beignets</h3><p>A flaky Dwyer&rsquo;s-style take on the classic, served with powdered sugar.</p><p style="margin-top:10px"><span class="ph">prices &amp; full list: confirm with owner</span></p></div></div>
+ </div>
+</section>
+
+<section class="story" id="story">
+ <div class="wrap grid">
+  <div><div class="sec-h" style="margin-bottom:18px"><span class="k">Our story</span><h2>A downtown anchor through every era</h2></div><p>It started in 1927 as Pop Stinson&rsquo;s Caf&eacute; on Jefferson Street. In 1965 Stanley Dwyer bought it and gave it the family name, and his son Michael carried the plate-lunch tradition forward from 1975.</p><p>Today the next generation of the Dwyer family keeps the line moving for downtown workers, families and travelers, through good years and hard ones. <span class="ph">owner to review story wording</span></p></div>
+  <div class="photo"><div><span class="ph">Photo placeholder</span><p style="margin-top:10px;color:#6a6258;font-size:14px">Use the owner's own photos (storefront, kitchen, signature dishes)</p></div></div>
+ </div>
+</section>
+
+<section class="extra" id="specials"><div class="wrap"><div class="sec-h"><span class="k" style="color:#f2c14e">This week</span><h2>Daily specials board</h2><p>Staff can update this board from a phone in seconds, instead of only posting specials on Facebook.</p></div><div class="grid3"><div class="card"><h3>Monday</h3><p><span class="ph">special to be added by staff</span></p></div><div class="card"><h3>Wednesday</h3><p><span class="ph">special to be added by staff</span></p></div><div class="card"><h3>Friday</h3><p><span class="ph">special to be added by staff</span></p></div></div><div class="cta" style="margin-top:28px"><a class="btn a" href="#visit">Catering &amp; group orders</a> <span class="ph" style="align-self:center">confirm if catering is offered</span></div></div></section>
+
+<section class="contact" id="visit">
+ <div class="wrap grid">
+  <div>
+   <div class="sec-h" style="margin-bottom:12px"><span class="k">Visit</span><h2>Come hungry</h2></div>
+   <p><strong>Dwyer&rsquo;s Caf&eacute;</strong><br>323 Jefferson St.<br>Lafayette, LA 70501<br><a href="tel:+13372359364"><strong>(337) 235-9364</strong></a></p>
+   <p style="margin-top:12px"><span class="ph">Hours shown on directories: daily 6 AM&ndash;2 PM. Confirm with owners.</span></p>
+  </div>
+  <div class="map" role="img" aria-label="Map placeholder"><div><div class="pin"></div><p>323 Jefferson St., Lafayette<br><small>Map placeholder &middot; embed live map</small></p></div></div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap grid">
+  <div><h4>Dwyer&rsquo;s Caf&eacute;</h4>323 Jefferson St.<br>Lafayette, LA 70501<br>(337) 235-9364</div>
+  <div><h4>Eat</h4><a href="#menu">Menu</a><br><a href="#story">Our story</a></div>
+  <div><h4>Visit</h4><a href="#visit">Hours &amp; directions</a><br><a href="tel:+13372359364">Call us</a></div>
+ </div>
+ <div class="wrap legal">&copy; 2026 Design mockup prepared by AISS Labs.  Not affiliated with or approved by Dwyer&rsquo;s Caf&eacute;. Sample content is marked.</div>
+</footer>
+<div class="callbar"><a class="btn a" href="tel:+13372359364">Call</a><a class="btn d" href="#visit">Directions</a></div>
+</body>
+</html>
